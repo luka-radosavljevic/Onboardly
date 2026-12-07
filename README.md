@@ -33,6 +33,7 @@ Geplant sind:
 - JavaScript für dynamische Aufgabenverwaltung
 - Automatische Aktualisierung des Fortschritts
 - Speicherung von Benutzereinstellungen
+- Implementierung eines Fortbildungsmanagements
 
 ## Vorschau
 
